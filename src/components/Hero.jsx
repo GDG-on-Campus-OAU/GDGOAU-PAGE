@@ -4,7 +4,6 @@ import gdgMark from "../assets/gdg-mark.png";
 import arches from "../assets/figma/arches.svg";
 import arrow from "../assets/figma/arrow.svg";
 import globe from "../assets/figma/globe.svg";
-import pill from "../assets/figma/pill.svg";
 import slashes from "../assets/figma/slashes-outline.svg";
 import star from "../assets/figma/star.svg";
 import hallInk from "../assets/hero/hall-ink.webp";
@@ -112,8 +111,6 @@ export default function Hero() {
           <PhotoFrame photo={photoA} frame={FRAMES.a} className="frame-a" />
           <PhotoFrame photo={photoB} frame={FRAMES.b} className="frame-b" />
           <PhotoFrame photo={photoC} frame={FRAMES.c} className="frame-c" />
-          <img className="art-star" src={star} alt="" />
-          <img className="art-pill" src={pill} alt="" />
           <img className="art-slashes" src={slashes} alt="" />
         </div>
       </div>

@@ -156,30 +156,6 @@
 .frame-b { right: 0; top: 24%; width: 44%; }
 .frame-c { left: 8%; bottom: 0; width: 46%; }
 
-.art-star {
-  position: absolute;
-  left: 53%;
-  top: 2%;
-  width: 9.5%;
-  height: auto;
-}
-
-.art-asterisk {
-  position: absolute;
-  left: 54%;
-  top: 3%;
-  width: 8%;
-  height: auto;
-}
-
-.art-pill {
-  position: absolute;
-  right: 0;
-  top: 3%;
-  width: 36%;
-  height: auto;
-}
-
 .art-slashes {
   position: absolute;
   left: 56%;
@@ -223,13 +199,6 @@
   .hero-art {
     margin: 0 auto;
     max-width: 500px;
-  }
-
-  .art-asterisk {
-    left: auto;
-    right: 4%;
-    top: 4%;
-    width: 8%;
   }
 }
 
