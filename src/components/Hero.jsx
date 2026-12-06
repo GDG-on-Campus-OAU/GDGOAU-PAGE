@@ -3,15 +3,14 @@ import gdgMarkLarge from "../assets/gdg-mark-lg.png";
 import gdgMark from "../assets/gdg-mark.png";
 import arches from "../assets/figma/arches.svg";
 import arrow from "../assets/figma/arrow.svg";
-import arrowPaper from "../assets/figma/arrow-paper.svg";
 import globe from "../assets/figma/globe.svg";
 import pill from "../assets/figma/pill.svg";
 import slashes from "../assets/figma/slashes-outline.svg";
-import slashesPaper from "../assets/figma/slashes-outline-paper.svg";
 import star from "../assets/figma/star.svg";
 import hallInk from "../assets/hero/hall-ink.webp";
 import { FRAME_WINDOW } from "../assets/figma/frameWindow";
 import { HERO_PHOTOS } from "../data/heroPhotos";
+import Sponsors from "./Sponsors";
 
 const INK = "#1e1e1e";
 const LINE = 2;
@@ -119,15 +118,7 @@ export default function Hero() {
         </div>
       </div>
 
-      <div className="hero-band">
-        <div className="hero-band-inner">
-          <img className="band-arrow" src={arrowPaper} alt="" />
-          <p>
-            We are a community where students learn from each other and turn what they learn into projects people can use.
-          </p>
-          <img className="band-slashes" src={slashesPaper} alt="" />
-        </div>
-      </div>
+      <Sponsors />
     </section>
   );
 }

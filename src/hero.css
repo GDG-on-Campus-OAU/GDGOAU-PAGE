@@ -139,7 +139,7 @@
 .hero-art {
   position: relative;
   width: 100%;
-  max-width: max(380px, min(clamp(540px, 42vw, 820px), calc(100svh - var(--header-h) - 250px)));
+  max-width: max(380px, min(clamp(540px, 42vw, 820px), calc(100svh - var(--header-h) - 240px)));
   align-self: start;
   margin-left: auto;
   aspect-ratio: 1 / 1;
@@ -186,41 +186,6 @@
   bottom: 5%;
   width: 8%;
   height: auto;
-}
-
-/* ----- bottom band ----- */
-.hero-band {
-  background: var(--ink);
-}
-
-.hero-band-inner {
-  max-width: 1640px;
-  margin: 0 auto;
-  padding: clamp(14px, calc(var(--u) * 1.6), 30px) clamp(24px, 4vw, 72px);
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr) auto;
-  align-items: center;
-  gap: clamp(24px, 5vw, 72px);
-}
-
-.band-arrow {
-  width: clamp(80px, 7vw, 130px);
-  height: auto;
-  transform: scaleX(-1);
-}
-
-.hero-band-inner p {
-  margin: 0;
-  max-width: 1000px;
-  font-size: clamp(15px, 1.5vw, 24px);
-  line-height: 1.6;
-  font-weight: 500;
-  color: #f0f0f0;
-}
-
-.band-slashes {
-  width: auto;
-  height: clamp(44px, calc(var(--u) * 4.4), 84px);
 }
 
 /* Drawing of the hall tucked into the bottom-right corner of the hero, fading out upward. */
@@ -279,15 +244,6 @@
   }
 
   .hero-dots { display: none; }
-
-  .hero-band-inner {
-    grid-template-columns: 1fr;
-    padding: 26px 22px;
-    gap: 16px;
-  }
-
-  .band-arrow { width: 84px; }
-  .band-slashes { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {

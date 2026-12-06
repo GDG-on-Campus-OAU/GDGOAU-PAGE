@@ -1,0 +1,115 @@
+/* ---------- Our sponsors band ---------- */
+.sp-band {
+  background: var(--ink);
+  color: #ffffff;
+  font-family: var(--brand-font);
+}
+
+.sp-band-inner {
+  max-width: 1640px;
+  margin: 0 auto;
+  padding: clamp(20px, 2.2vw, 32px) clamp(24px, 4vw, 72px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(14px, 1.5vw, 20px);
+}
+
+.sp-label {
+  margin: 0;
+  font-family: "Google Sans Mono", "Roboto Mono", ui-monospace, monospace;
+  font-size: clamp(11px, 0.8vw, 12.5px);
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.52);
+}
+
+.sp-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(28px, 5vw, 68px);
+}
+
+.sp-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sp-trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 4px;
+  border-radius: 8px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.sp-trigger:focus-visible {
+  outline: 2px solid #ffd427;
+  outline-offset: 6px;
+}
+
+.sp-logo {
+  display: block;
+  width: auto;
+  height: clamp(24px, 2.4vw, 36px);
+  object-fit: contain;
+  filter: grayscale(1) brightness(1.4);
+  opacity: 0.45;
+  transition: filter 260ms ease, opacity 260ms ease, transform 260ms ease;
+}
+
+.sp-logo--datacamp {
+  height: clamp(28px, 2.8vw, 42px);
+}
+
+.sp-logo--novac {
+  height: clamp(19px, 1.9vw, 28px);
+}
+
+.sp-trigger:hover .sp-logo,
+.sp-trigger:focus-visible .sp-logo,
+.sp-trigger:active .sp-logo {
+  filter: grayscale(0) brightness(1);
+  opacity: 1;
+  transform: translateY(-1px);
+}
+
+@media (max-width: 560px) {
+  .sp-band-inner {
+    padding: 22px 20px;
+    gap: 14px;
+  }
+
+  .sp-list {
+    gap: 24px 36px;
+  }
+
+  .sp-logo--datacamp {
+    height: 28px;
+  }
+
+  .sp-logo--novac {
+    height: 19px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sp-logo {
+    transition: none;
+  }
+
+  .sp-trigger:hover .sp-logo,
+  .sp-trigger:focus-visible .sp-logo,
+  .sp-trigger:active .sp-logo {
+    transform: none;
+  }
+}
