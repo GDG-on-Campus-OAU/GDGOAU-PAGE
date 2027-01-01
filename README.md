@@ -73,6 +73,7 @@ npm run preview
 - `npm run dev` — start the app locally
 - `npm run build` — build the production bundle
 - `npm run preview` — preview the built app locally
+- `npm run check` — look for hidden code in the source files. It runs by itself before `dev` and `build`, and stops them if it finds any
 
 ## Deployment
 
