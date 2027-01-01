@@ -34,8 +34,15 @@ for (const file of files) {
   });
 }
 
+// Values in wrangler.json are public. Keys belong in Cloudflare: wrangler secret put NAME
+for (const file of files.filter((f) => f.endsWith("wrangler.json"))) {
+  for (const name of Object.keys(JSON.parse(readFileSync(file, "utf8")).vars ?? {})) {
+    if (/SECRET|TOKEN|PASSWORD|API_KEY/i.test(name)) problems.push(`${file} has ${name} in public view. Store it with: wrangler secret put`);
+  }
+}
+
 if (problems.length) {
-  console.error(`Possible hidden code. Do not run this project until someone has looked:\n  ${problems.join("\n  ")}`);
+  console.error(`Stopped. Do not run or deploy this project until someone has looked:\n  ${problems.join("\n  ")}`);
   process.exit(1);
 }
-console.log(`No hidden code in ${files.length} files.`);
+console.log(`No hidden code or public keys in ${files.length} files.`);
