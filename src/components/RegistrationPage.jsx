@@ -24,7 +24,7 @@ export default function RegistrationPage() {
     typeof window !== "undefined" ? new URLSearchParams(window.location.search).get("community") : "web-development";
 
   const defaultCommunity = useMemo(
-    () => communities.find((community) => community.id === initialCommunity) || communities[0],
+    () => communities.find((community) => community.id === initialCommunity) || communities.find((community) => community.id === "web-development"),
     [initialCommunity]
   );
 

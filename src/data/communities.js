@@ -1,4 +1,5 @@
 import {
+  UserGroupIcon,
   CodeIcon,
   Shield02Icon,
   Analytics01Icon,
@@ -13,8 +14,29 @@ import {
   SmartPhone01Icon,
   GameController01Icon,
 } from "hugeicons-react";
+import gdg1 from "../assets/communities/gdg-1.webp";
+import gdg2 from "../assets/communities/gdg-2.webp";
 
+// `image` is optional: cards show it in place of the icon. Small spots (form, footer) always use the icon.
 export const communities = [
+  {
+    id: "gdg-1",
+    name: "GDG 1",
+    icon: UserGroupIcon,
+    image: gdg1,
+    description:
+      "A general group for everyone at GDG OAU. Ask questions and meet members from every track.",
+    groupLink: "https://chat.whatsapp.com/B7geqBwjuoKI8vIWajTyoX",
+  },
+  {
+    id: "gdg-2",
+    name: "GDG 2",
+    icon: UserGroupIcon,
+    image: gdg2,
+    description:
+      "Our second general group. Meet more members, share what you are learning and ask for help.",
+    groupLink: "https://chat.whatsapp.com/EFxlspLHfPL5ULFH7FqFzN",
+  },
   {
     id: "web-development",
     name: "Web Development",

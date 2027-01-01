@@ -18,6 +18,9 @@
 .cm-card { display: flex; flex-direction: column; gap: 12px; padding: clamp(20px, 1.8vw, 32px); background: var(--tint); border: 2px solid var(--ink); border-radius: 28px; transition: transform 180ms ease; }
 .cm-card:hover { transform: translateY(-4px); }
 .cm-icon { display: grid; place-items: center; width: 60px; height: 60px; margin-bottom: 6px; background: #fff; border: 2px solid var(--ink); border-radius: 50%; }
+/* cards with a photo take two columns, so GDG 1 and GDG 2 fill the first row */
+.cm-card.has-photo { grid-column: span 2; }
+.cm-photo { display: block; width: 100%; height: auto; aspect-ratio: 607 / 340; object-fit: cover; margin-bottom: 6px; border: 2px solid var(--ink); border-radius: 18px; }
 .cm-card h2 { margin: 0; font-size: clamp(21px, 1.7vw, 30px); font-weight: 800; letter-spacing: -.02em; line-height: 1.15; }
 .cm-card p { margin: 0; flex: 1; font-size: clamp(15px, 1.1vw, 18px); line-height: 1.55; font-weight: 500; }
 .cm-join { align-self: flex-start; margin-top: 10px; padding: 12px 22px; background: var(--ink); color: #fff; border-radius: 999px; font-weight: 600; text-decoration: none; }
@@ -70,7 +73,7 @@
 .rg-link { color: var(--ink); font-weight: 600; }
 .rg-note { margin: 0; padding: 14px 18px; background: #ffe7a5; border: 2px solid var(--ink); border-radius: 16px; font-weight: 500; }
 
-@media (max-width: 1100px) { .cm-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .rg-layout { grid-template-columns: 1fr; } .rg-side { position: static; } .rg-deco { display: none; } }
+@media (max-width: 1100px) { .cm-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .cm-card.has-photo { grid-column: auto; } .rg-layout { grid-template-columns: 1fr; } .rg-side { position: static; } .rg-deco { display: none; } }
 @media (max-width: 900px) { .pg { --header-h: 76px; } }
 @media (max-width: 620px) { .cm-grid { grid-template-columns: 1fr; } .rg-row { grid-template-columns: 1fr; } .pg-star { display: none; } .pg-foot-inner { flex-direction: column; align-items: flex-start; } }
 @media (prefers-reduced-motion: reduce) { .cm-card { transition: none; } .cm-card:hover { transform: none; } }

@@ -31,8 +31,12 @@ export default function CommunitiesPage() {
             {communities.map((c, i) => {
               const Icon = c.icon;
               return (
-                <li className="cm-card" key={c.id} style={{ "--tint": TINTS[i % 4] }}>
-                  <span className="cm-icon"><Icon size={30} strokeWidth={1.8} aria-hidden="true" /></span>
+                <li className={`cm-card${c.image ? " has-photo" : ""}`} key={c.id} style={{ "--tint": TINTS[i % 4] }}>
+                  {c.image ? (
+                    <img className="cm-photo" src={c.image} alt="" width="607" height="340" />
+                  ) : (
+                    <span className="cm-icon"><Icon size={30} strokeWidth={1.8} aria-hidden="true" /></span>
+                  )}
                   <h2>{c.name}</h2>
                   <p>{c.description}</p>
                   <a className="cm-join" href={`/page?community=${c.id}`}>
