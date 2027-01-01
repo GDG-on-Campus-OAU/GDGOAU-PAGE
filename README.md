@@ -73,7 +73,7 @@ npm run preview
 - `npm run dev` — start the app locally
 - `npm run build` — build the production bundle
 - `npm run preview` — preview the built app locally
-- `npm run check` — look for hidden code in the source files. It runs by itself before `dev` and `build`, and stops them if it finds any
+- `npm run check` — look for hidden code in the source files and keys in `wrangler.json`. It runs by itself before `dev` and `build`, and stops them if it finds any
 
 ## Deployment
 
@@ -84,6 +84,10 @@ The project is deployed with **Cloudflare Pages**:
 - **Output directory:** `dist`
 
 Single-page application (SPA) routing is handled automatically via `public/_redirects`.
+
+### Keys
+
+Never put keys in `wrangler.json`; this repo is public. The live site reads `REGISTRATION_API_SECRET`, `NOTION_API_KEY` and `NOTION_DATABASE_ID` from Cloudflare secrets (`wrangler secret put NAME`).
 
 ## Notes
 
