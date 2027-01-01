@@ -93,7 +93,7 @@ export default function Tracks() {
               >
                 <span className="peg" aria-hidden="true"><i /></span>
                 <article className="polaroid">
-                  <div className="polaroid-pic"><Icon size={64} strokeWidth={1.5} aria-hidden="true" /></div>
+                  <div className="polaroid-pic">{c.image ? <img src={c.image} alt="" width="607" height="340" loading="lazy" /> : <Icon size={64} strokeWidth={1.5} aria-hidden="true" />}</div>
                   <h3>{c.name}</h3>
                   <p>{c.description}</p>
                   <a href={c.groupLink} target="_blank" rel="noopener noreferrer">
